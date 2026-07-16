@@ -62,6 +62,9 @@ async function sendTextToBackground(text) {
 
     console.log(storage.resume.content, "resume content");
 
+    btn.disabled = true;
+    btn.innerText = "Analyzing...";
+    btn.style.opacity = 0.7;
 
     chrome.runtime.sendMessage(
         {
@@ -70,10 +73,19 @@ async function sendTextToBackground(text) {
         },
         (response) => {
             console.log(response, "response coming from background")
-            btn.textContent = response
+
+            btn.disabled = false;
+            btn.style.opacity = 1;
+
+            if (!response || !response.success) {
+                btn.innerText = "Failed - try again";
+            } else {
+                btn.innerText = "Done! Click the extension icon ↗";
+            }
+
             setTimeout(() => {
-                btn.remove();
-            }, 6000)
+                btn && btn.remove();
+            }, 5000)
         }
     )
 }

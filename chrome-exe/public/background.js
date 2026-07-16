@@ -32,13 +32,26 @@ async function callApi(message, sendResponse) {
         .then((data) => data.json())
         .then((dataInObject) => {
             console.log(dataInObject, 'data from api');
-            sendResponse(dataInObject.data.ats);
+
+            // save full result so the popup (App.jsx) can read it
+            chrome.storage.local.set({ atsResult: dataInObject.data }, () => {
+                console.log("ATS result saved to storage");
+            });
+
+            // show a badge on the extension icon so user knows a result is ready
+            chrome.action.setBadgeText({ text: "✓" });
+            chrome.action.setBadgeBackgroundColor({ color: "#1a7f4b" });
+
+            sendResponse({ success: true, data: dataInObject.data });
         })
         .catch(err => {
             console.log(err, 'err from fetch');
-            sendResponse("Something went wrong");
+
+            // show a red "!" badge so the user knows something failed
+            chrome.action.setBadgeText({ text: "!" });
+            chrome.action.setBadgeBackgroundColor({ color: "#c0392b" });
+
+            sendResponse({ success: false, error: "Something went wrong" });
         })
-
-
 
 }
