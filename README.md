@@ -1,10 +1,21 @@
 # 🚀 ATS Resume Checker – AI-Powered Resume Analyzer
 
-\<p align="center">   \<strong>Make Your Resume Stand Out. Get Closer to Your Dream Job!\</strong> \</p>
+<div align="center">
 
-\<p align="center">   An intelligent Chrome Extension that analyzes your resume against a Job Description using Google Gemini AI and provides an ATS compatibility score, keyword analysis, and actionable improvement suggestions. \</p>
+### Make Your Resume Stand Out. Get Closer to Your Dream Job!
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</p>
+An intelligent Chrome Extension that analyzes your resume against a Job Description using Google Gemini AI and provides an ATS compatibility score, keyword analysis, and actionable improvement suggestions.
+
+<br/>
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+
+</div>
 
 ---
 
@@ -28,16 +39,16 @@ By combining React, Node.js, PDF text extraction, and Google's Gemini AI, the ap
 
 ## ✨ Key Features
 
-| Feature                      | Description                                                  |
-| ---------------------------- | ------------------------------------------------------------ |
-| 📄 Resume Upload             | Upload your resume in PDF format.                            |
-| 📝 PDF Text Extraction       | Extract readable text from the uploaded resume.              |
-| 🌐 Job Description Selection | Select job description text directly from websites.          |
-| 🤖 AI-Powered Analysis       | Use Google Gemini AI to compare resume and job requirements. |
-| 📊 ATS Score                 | Generate a resume compatibility score as a percentage.       |
-| ✅ Matching Keywords          | Identify skills and keywords present in both documents.      |
-| ❌ Missing Keywords           | Find important job-related keywords missing from the resume. |
-| 💡 Improvement Suggestions   | Receive actionable recommendations to improve your resume.   |
+| Feature | Description |
+|---|---|
+| 📄 Resume Upload | Upload your resume in PDF format. |
+| 📝 PDF Text Extraction | Extract readable text from the uploaded resume. |
+| 🌐 Job Description Selection | Select job description text directly from websites. |
+| 🤖 AI-Powered Analysis | Use Google Gemini AI to compare resume and job requirements. |
+| 📊 ATS Score | Generate a resume compatibility score as a percentage. |
+| ✅ Matching Keywords | Identify skills and keywords present in both documents. |
+| ❌ Missing Keywords | Find important job-related keywords missing from the resume. |
+| 💡 Improvement Suggestions | Receive actionable recommendations to improve your resume. |
 
 ---
 
@@ -122,8 +133,6 @@ By combining React, Node.js, PDF text extraction, and Google's Gemini AI, the ap
 ATS-Resume-Checker/
 │
 ├── backend/
-│   ├── node_modules/
-│   ├── .env
 │   ├── package.json
 │   ├── package-lock.json
 │   └── server.js
@@ -136,11 +145,6 @@ ATS-Resume-Checker/
     │   └── icons/
     │
     ├── src/
-    │   ├── App.jsx
-    │   ├── App.css
-    │   ├── main.jsx
-    │   └── assets/
-    │
     ├── index.html
     ├── package.json
     └── vite.config.js
@@ -150,29 +154,17 @@ ATS-Resume-Checker/
 
 ## 🚀 Installation & Setup
 
-Follow these steps to run the project locally.
-
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Haribabu-72/AI-Resume-Analyser.git
-```
-
-```bash
 cd AI-Resume-Analyser
 ```
 
 ### 2. Backend Setup
 
-Navigate to the backend folder:
-
 ```bash
 cd backend
-```
-
-Install dependencies:
-
-```bash
 npm install
 ```
 
@@ -182,13 +174,13 @@ Create a `.env` file inside the backend folder:
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY
 ```
 
-Start the backend server:
+Start the backend:
 
 ```bash
 npm start
 ```
 
-The backend runs at:
+Backend runs at:
 
 ```text
 http://localhost:4000
@@ -196,21 +188,11 @@ http://localhost:4000
 
 ### 3. Frontend Setup
 
-Open another terminal and navigate to the Chrome extension folder:
+Open another terminal:
 
 ```bash
 cd chrome-exe
-```
-
-Install dependencies:
-
-```bash
 npm install
-```
-
-Build the Chrome Extension:
-
-```bash
 npm run build
 ```
 
@@ -227,16 +209,6 @@ npm run build
 
 ## 🔐 Environment Variables & Security
 
-The backend uses environment variables to protect sensitive API credentials.
-
-Example:
-
-```env
-GEMINI_API_KEY=YOUR_GEMINI_API_KEY
-```
-
-**Important security practices:**
-
 - Never upload `.env` files to GitHub.
 - Never expose your Gemini API key in frontend code.
 - Add `.env` and `node_modules/` to `.gitignore`.
@@ -246,14 +218,12 @@ GEMINI_API_KEY=YOUR_GEMINI_API_KEY
 
 ## 🎯 Expected Output
 
-The application generates an AI-based resume analysis containing:
-
-| Output            | Result                                          |
-| ----------------- | ----------------------------------------------- |
-| ATS Score         | Resume compatibility percentage                 |
+| Output | Result |
+|---|---|
+| ATS Score | Resume compatibility percentage |
 | Matching Keywords | Skills found in both resume and job description |
-| Missing Keywords  | Important skills not found in the resume        |
-| Suggestions       | Recommendations to improve resume content       |
+| Missing Keywords | Important skills not found in the resume |
+| Suggestions | Recommendations to improve resume content |
 
 *Note: The ATS score is an AI-generated estimate for guidance, not a guarantee of selection or an actual employer ATS result.*
 
@@ -280,20 +250,10 @@ The application generates an AI-based resume analysis containing:
 
 ---
 
-## 👨‍💻 Developer
+<div align="center">
 
-**Haribabu**
+**Built with ❤️ using React, Node.js and Google Gemini AI**
 
-GitHub: [@Haribabu-72](https://github.com/Haribabu-72)
+⭐ If you find this project useful, consider giving it a star on GitHub!
 
-Project: [ATS Resume Checker](https://github.com/Haribabu-72/AI-Resume-Analyser)
-
----
-
-\<p align="center">
-&#x20; \<strong>Built with ❤️ using React, Node.js and Google Gemini AI\</strong>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ If you find this project useful, consider giving it a star on GitHub!
-\</p>
+</div>
